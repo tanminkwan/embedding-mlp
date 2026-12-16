@@ -152,6 +152,9 @@
 ## 부록 1. 학습 흐름 (Batch)
 
 ```mermaid
+---
+title: 학습흐름도
+---
 flowchart TD
     FB["추론 흐름의 미분류 건<br/>주기 검토 결과"]
     S1["① 역할별·복합 영역 IT 질의 합성<br/>LLM"]
@@ -180,6 +183,9 @@ flowchart TD
 ## 부록 2. 추론 흐름 (Real-time Inference)
 
 ```mermaid
+---
+title: 추론흐름도
+---
 flowchart TD
     M["2차 모델 파일<br/>(학습 흐름 산출물, 서비스 기동 시 로드)"]
     R7["⑦ Completion Log 질의 수신 · 전처리<br/>Code (Loki 연계)"]
